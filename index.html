@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>CZONE CLIENT</title>
-<meta name="description" content="CZONE CLIENT : le launcher Minecraft Java pour Windows avec son propre mod. 228 effets visuels, 52 capes animées, HUD déplaçable, mods Modrinth et CurseForge rangés par profil.">
+<meta name="description" content="CZONE CLIENT : le launcher Minecraft Java pour Windows avec son propre mod. 229 effets visuels, 52 capes animées, HUD déplaçable, mods Modrinth et CurseForge rangés par profil.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#10052f">
 <meta property="og:title" content="CZONE CLIENT">
@@ -68,7 +68,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .nav .rond:hover{background:rgba(255,255,255,.14)}
 .nav .btn{opacity:0;visibility:hidden;margin-left:calc(-1*var(--lb,166px));transform:scale(.8);transition:opacity .25s,margin .45s cubic-bezier(.2,.9,.25,1),transform .5s var(--ressort),visibility 0s .3s}
 .nav.passe .btn{opacity:1;visibility:visible;margin-left:0;transform:none;transition-delay:0s}
-@media(max-width:860px){.nav .lien{display:none}}
+@media(max-width:980px){.nav .lien{display:none}}
 @media(max-width:480px){.nav{padding-left:12px;gap:2px}.nav .marque{gap:6px;font-size:16px}.nav .btn{padding:0 17px;font-size:16px}.nav .btn .ic{display:none}}
 @media(max-width:380px){.nav.passe .rond{display:none}}
 </style>
@@ -297,6 +297,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .index button:hover{color:#fff;background:rgba(255,255,255,.08)}
 .index button[aria-pressed=true]{color:#fff;font-weight:800;background:var(--chrome);box-shadow:var(--chrome-bord)}
 .aussi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(20px,3vw,44px);margin-top:clamp(44px,5vw,72px);padding-inline:14px}
+.aussi{grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.35fr)}.corrige dt{color:#5dffc9}.corrige dd+dd{margin-top:8px}
 .aussi dt{font-weight:800;font-size:18px;margin-bottom:2px}.aussi dd{color:var(--doux);font-size:16px;text-wrap:pretty}
 @media(max-width:1080px){.index{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin-inline:calc(-1*clamp(16px,4vw,60px));padding-inline:clamp(16px,4vw,60px)}.index::-webkit-scrollbar{display:none}.index>div{flex:0 0 auto;width:max-content;min-width:190px;scroll-snap-align:center}.aussi{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){
@@ -329,8 +330,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 <section class="neuf" id="nouveautes">
   <div class="l">
     <div class="tete">
-      <h2>120 effets de plus dans cette mise à jour</h2>
-      <p class="intro">Le mod passe de 108 à 228 effets. En voici vingt-cinq : choisis un nom, l'image vient directement du jeu.</p>
+      <h2>121 effets de plus dans cette mise à jour</h2>
+      <p class="intro">Le mod passe de 108 à 229 effets. En voici vingt-six : choisis un nom, l'image vient directement du jeu.</p>
     </div>
     <div class="scene" id="scene2" role="group" aria-label="Aperçu des nouveaux effets">
       <img class="vu" src="img/e-dome.webp" alt="Dôme d'énergie" width="1120" height="630" loading="lazy"><img alt="" width="1120" height="630">
@@ -341,14 +342,14 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
       <div><h3>Ciel et météo<b>+30</b></h3><button data-src="img/e-dragon.webp" data-d="Il ondule dans le ciel, autour de la perle qu'il poursuit." aria-pressed="false">Dragon céleste</button><button data-src="img/e-nebuleuse.webp" data-d="Des nuages de gaz s'étirent et de jeunes étoiles s'y allument." aria-pressed="false">Nébuleuse</button><button data-src="img/e-phenix.webp" data-d="Un oiseau de feu tourne au-dessus de toi, la traîne embrasée." aria-pressed="false">Phénix</button><button data-src="img/e-ballons.webp" data-d="Elles dérivent et rallument leur brûleur de temps en temps." aria-pressed="false">Montgolfières</button><button data-src="img/e-tornade.webp" data-d="Elle emporte des débris et lance des éclairs, sans rien casser." aria-pressed="false">Tornade lointaine</button></div>
       <div><h3>Au sol<b>+20</b></h3><button data-src="img/e-arbre.webp" data-d="Reste immobile : il pousse près de toi, fleurit et perd ses pétales." aria-pressed="false">Arbre de lumière</button><button data-src="img/e-cristaux.webp" data-d="Des cristaux percent le sol, brillent, puis rentrent quand tu pars." aria-pressed="false">Jardin de cristal</button><button data-src="img/e-torii.webp" data-d="Un portique ancien s'élève devant toi, lanternes allumées." aria-pressed="false">Torii enchanté</button><button data-src="img/e-volcan.webp" data-d="Il gronde devant toi : lave, fumée et bombes incandescentes." aria-pressed="false">Volcan miniature</button><button data-src="img/e-piano.webp" data-d="Les touches que tu foules s'enfoncent et lancent des notes." aria-pressed="false">Piano au sol</button></div>
       <div><h3>Autour de toi<b>+30</b></h3><button data-src="img/e-dome.webp" data-d="Chaque coup donné ou reçu fait courir une onde sur ses alvéoles. Ici avec le Gardien spectral." aria-pressed="true">Dôme d'énergie</button><button data-src="img/e-trounoir.webp" data-d="Il flotte près de ton épaule et courbe la lumière de son disque." aria-pressed="false">Trou noir</button><button data-src="img/e-epees.webp" data-d="Neuf épées dans ton dos, qui s'écartent à chaque coup." aria-pressed="false">Éventail d'épées</button><button data-src="img/e-rosace.webp" data-d="Elle tourne dans ton dos et colore le sol." aria-pressed="false">Rosace de vitrail</button><button data-src="img/e-carrousel.webp" data-d="Un manège miniature tourne à côté de toi, chevaux de bois compris." aria-pressed="false">Carrousel</button></div>
-      <div><h3>En action<b>+20</b></h3><button data-src="img/e-sceau.webp" data-d="Il s'écrit devant toi sur trois étages, puis lance un rayon." aria-pressed="false">Sceau d'invocation</button><button data-src="img/e-lances.webp" data-d="Sept lances de lumière se plantent devant toi à chaque coup." aria-pressed="false">Pluie de lances</button><button data-src="img/e-lotus.webp" data-d="Il s'épanouit là où tu retombes." aria-pressed="false">Lotus d'atterrissage</button><button data-src="img/e-roche.webp" data-d="Ton atterrissage soulève des rochers, qui se retirent ensuite." aria-pressed="false">Couronne de roche</button><button data-src="img/e-vague.webp" data-d="Elle se dresse derrière toi quand tu cours et retombe à l'arrêt." aria-pressed="false">Vague de surf</button></div>
+      <div><h3>En action<b>+21</b></h3><button data-src="img/e-sceau.webp" data-d="Il s'écrit devant toi sur trois étages, puis lance un rayon." aria-pressed="false">Sceau d'invocation</button><button data-src="img/e-lances.webp" data-d="Sept lances de lumière se plantent devant toi à chaque coup." aria-pressed="false">Pluie de lances</button><button data-src="img/e-lotus.webp" data-d="Il s'épanouit là où tu retombes." aria-pressed="false">Lotus d'atterrissage</button><button data-src="img/e-roche.webp" data-d="Ton atterrissage soulève des rochers, qui se retirent ensuite." aria-pressed="false">Couronne de roche</button><button data-src="img/e-vague.webp" data-d="Elle se dresse derrière toi quand tu cours et retombe à l'arrêt." aria-pressed="false">Vague de surf</button><button data-src="img/e-main.webp" data-d="Place, tourne et agrandis ta main et l'objet tenu, avec sept styles de départ. Ta visée ne change pas." aria-pressed="false">View model</button></div>
       <div><h3>Créatures<b>+20</b></h3><button data-src="img/e-glace.webp" data-d="Des cristaux poussent sur la créature touchée, puis fondent." aria-pressed="false">Prise de glace</button><button data-src="img/e-cage.webp" data-d="Elle se referme un instant sur la créature que tu touches." aria-pressed="false">Cage électrique</button><button data-src="img/e-feu.webp" data-d="Les créatures hostiles que tu vois portent des flammes." aria-pressed="false">Couronnes de feu</button><button data-src="img/e-vie.webp" data-d="Les cristaux s'éteignent à mesure qu'elle perd de la vie." aria-pressed="false">Vie en cristaux</button><button data-src="img/e-fete.webp" data-d="Un chapeau pour chacune, avec pompon et ampoules." aria-pressed="false">Chapeaux de fête</button></div>
     </div>
     <dl class="aussi">
-      <div><dt>Cape et ailes stables</dt><dd>Elles restent en place quand tu cours et quand tu sautes.</dd></div>
       <div><dt>Arc-en-ciel</dt><dd>Fais défiler les teintes sur un seul module, ou partout d'un coup.</dd></div>
       <div><dt>Corps en verre</dt><dd>À la première personne, ton bras devient transparent lui aussi.</dd></div>
       <div><dt>Plus de réglages</dt><dd>Taille, opacité, quantité, durée ou vitesse sur les effets qui existaient déjà.</dd></div>
+      <div class="corrige"><dt>Corrigé</dt><dd>La cape et les ailes restent en place quand tu cours et sautes.</dd><dd>Le bras en verre tient ses objets dans le poing.</dd><dd>En 1.8.9, les armes 3D ont la bonne taille.</dd></div>
     </dl>
   </div>
 </section>
@@ -387,7 +388,7 @@ dialog.vue button{position:absolute;right:12px;top:12px;width:48px;height:48px;b
   <div class="l">
     <div class="tete">
       <h2>Maj droite, et le jeu change d'allure</h2>
-      <p class="intro">Le mod CZONE ajoute 228 effets visuels, 30 éléments de HUD et 25 modules de jeu. Tout se règle dans la partie, en français ou en anglais, et <kbd>F9</kbd> ramène le rendu normal.</p>
+      <p class="intro">Le mod CZONE ajoute 229 effets visuels, 30 éléments de HUD et 25 modules de jeu. Tout se règle dans la partie, en français ou en anglais, et <kbd>F9</kbd> ramène le rendu normal.</p>
     </div>
     <div class="murs" id="murs">
       <figure class="a"><button><img src="img/accueil.webp" alt="Menu principal CZONE : coucher de soleil violet sur un lac, logo dans la lune" width="1200" height="675" loading="lazy"></button><figcaption><h3>Un nouveau menu principal</h3>Reprends ton dernier monde, ouvre les cosmétiques ou règle le mod avant même de jouer.</figcaption></figure>
@@ -448,8 +449,8 @@ dialog.vue button{position:absolute;right:12px;top:12px;width:48px;height:48px;b
 </style>
 <section class="versions" id="versions">
   <div class="l">
-    <div class="tete"><h2>Le même mod sur cinq versions</h2><p class="intro">Les 228 effets et les 52 capes sont dans chacune des cinq. Le launcher démarre aussi les autres versions de Minecraft, simplement sans le mod CZONE.</p></div>
-    <div class="nb3"><p class="v"><b>228</b>effets visuels</p><p class="h"><b>30</b>éléments de HUD</p><p class="j"><b>25</b>modules de jeu</p></div>
+    <div class="tete"><h2>Le même mod sur cinq versions</h2><p class="intro">Les 229 effets et les 52 capes sont dans chacune des cinq. Le launcher démarre aussi les autres versions de Minecraft, simplement sans le mod CZONE.</p></div>
+    <div class="nb3"><p class="v"><b>229</b>effets visuels</p><p class="h"><b>30</b>éléments de HUD</p><p class="j"><b>25</b>modules de jeu</p></div>
     <ol>
       <li><b><span>26.2</span><span>1.21.11</span><span>1.21.1</span><span>1.20.1</span></b><p>Tout le mod, avec les ateliers de création, la visite guidée des effets et le comparateur de styles.</p></li>
       <li><b>1.8.9</b><p>Tous les modules et les ateliers, sans la visite ni le comparateur. Le totem ou le bouclier n'existent pas encore : la pomme dorée et la parade à l'épée prennent le relais.</p></li>
@@ -499,7 +500,7 @@ footer a{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-we
       <a class="btn chrome grand telecharge" href="CZONE-CLIENT-Setup-1.0.0.exe" download><svg class="ic"><use href="#i-download"/></svg>Télécharger pour Windows</a>
       <div class="compteur verre"><span class="point"></span><span class="nb" aria-hidden="true"></span><small class="txt">connexion au compteur</small></div>
     </div>
-    <div class="sha"><span>Empreinte SHA-256</span><code id="sha">1dc9f9acce2cc327929237f9bcc91bab4902df5838f9ac943759a6972b1791a3</code><button id="copie">Copier</button></div>
+    <div class="sha"><span>Empreinte SHA-256</span><code id="sha">40baebdde12914c939097cf088ce738a18b63374d7b8ffeb9e8565799c1a46f7</code><button id="copie">Copier</button></div>
 
     <div class="faq">
       <h2>Questions</h2>
