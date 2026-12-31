@@ -1,6 +1,25 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/CZONE-CLIENT-Setup-1.0.0.exe",
+      "destination": "/CZONE-CLIENT-Setup-1.0.1.exe",
+      "permanent": false
+    }
+  ],
   "headers": [
-    { "source": "/(.*)\\.exe", "headers": [{ "key": "Content-Disposition", "value": "attachment" }, { "key": "X-Content-Type-Options", "value": "nosniff" }] }
+    {
+      "source": "/(.*)\\.exe",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    }
   ]
 }
